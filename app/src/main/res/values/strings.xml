@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Cooking &amp; Baking</string>
+    <string name="asset_statements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://cooking-baking.com\"}}, {\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://www.cooking-baking.com\"}}]</string>
+    <string name="hero_banner_cd">Freshly baked sourdough loaf and baking utensils on a warm kitchen table</string>
+    <string name="brand_tagline">Recipes, kitchen guides, and fresh bakes from cooking-baking.com</string>
+    <string name="action_open_twa">Open Full-Screen App</string>
+    <string name="action_open_webview">Open In-App Browser</string>
+    <string name="action_enable_notifications">Enable Push Alerts</string>
+    <string name="action_retry">Try Again</string>
+    <string name="action_back">Back</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_share">Share page</string>
+    <string name="action_open_external">Open in Chrome</string>
+    <string name="action_home">Home</string>
+    <string name="action_setup_guide">Play Store &amp; Domain Setup</string>
+    <string name="status_notifications_on">Push alerts active</string>
+    <string name="status_notifications_off">Push alerts paused</string>
+    <string name="offline_title">Kitchen is offline</string>
+    <string name="offline_subtitle">Check your internet connection to load the latest recipes from cooking-baking.com.</string>
+</resources>

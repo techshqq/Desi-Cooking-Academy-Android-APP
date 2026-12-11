@@ -1,0 +1,6 @@
+{
+  "name": "Cooking & Baking",
+  "description": "Android browser app for cooking-baking.com with push notification permission on launch, deep linking, CAPTCHA compatibility, and Google Analytics support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
